@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhavana Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f1a;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#161625;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#a855f7;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#a855f7;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:50px 8%;
+}
+
+.hero img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #a855f7;
+    object-position:center top;
+    background-color:white;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    color:#c084fc;
+    margin-bottom:15px;
+    min-height:40px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    max-width:600px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.resume-btn{
+    background:#a855f7;
+    color:white;
+}
+
+.contact-btn{
+    border:2px solid #a855f7;
+    color:white;
+}
+
+/* Sections */
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#c084fc;
+    margin-bottom:40px;
+}
+
+.about-box{
+    background:#1c1c2b;
+    padding:30px;
+    border-radius:15px;
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:#a855f7;
+    padding:12px 20px;
+    border-radius:30px;
+}
+
+/* Cards */
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    width:300px;
+    background:#1c1c2b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#c084fc;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* Contact Form */
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    background:#a855f7;
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.social{
+    text-align:center;
+    margin-top:30px;
+}
+
+.social a{
+    color:#c084fc;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+/* Footer */
+
+footer{
+    background:#161625;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+}
+
+.hero-text h1{
+    font-size:35px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">BP</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Home -->
+
+<section class="hero" id="home">
+
+<img src="BhavanaImage.jpeg" alt="Profile">
+
+<div class="hero-text">
+
+<h1>Hi, I'm Bhavana Pharande</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+Aspiring Full Stack Web Developer passionate about
+building responsive websites and web applications
+using HTML, CSS, JavaScript, PHP, MySQL, React and MongoDB.
+</p>
+
+<a href="#contact" class="btn contact-btn">
+Contact Me
+</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-box">
+
+I am a Third-Year Computer Engineering student with a
+strong interest in Web Development and Software Engineering.
+
+I enjoy creating responsive websites and learning new
+technologies. I am currently seeking internship opportunities
+to improve my technical and professional skills.
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">PHP</div>
+<div class="skill">Java</div>
+<div class="skill">React</div>
+<div class="skill">MySQL</div>
+<div class="skill">MongoDB</div>
+<div class="skill">GitHub</div>
+<div class="skill">Bootstrap</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="card-container">
+<div class="card">
+        <h3>Social Media Analysis Chatbot</h3>
+        <p>
+            AI-powered chatbot built using Botpress that provides
+            social media analysis and interactive user responses.
+        </p>
+
+        <br>
+
+        <a href="https://cdn.botpress.cloud/webchat/v2.4/shareable.html?configUrl=https://files.bpcontent.cloud/2025/04/24/10/20250424102908-F6BI1LGF.json"
+           target="_blank"
+           class="btn resume-btn">
+           Live Demo
+        </a>
+
+</div>
+<div class="card">
+<h3>Cafeteria Food Portal</h3>
+<p>
+Food ordering portal using PHP and MySQL with login,
+registration, menu display and order tracking.
+</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>
+Responsive personal portfolio website showcasing
+skills, projects and certifications.
+</p>
+</div>
+
+<div class="card">
+        <h3>Hospital Management System</h3>
+        <p>
+            Developed using Java and MySQL to manage patient records,
+             appointments and hospital operations.
+        </p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- Certificates -->
+
+<section id="certificates">
+
+<h2 class="section-title">Certificates</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Beginning Responsive Web Development</h3>
+</div>
+
+<div class="card">
+<h3>Front End Development Foundation Certification</h3>
+</div>
+
+<div class="card">
+<h3>Responsive Web Development with HTML5, CSS3, JavaScript</h3>
+</div>
+
+<div class="card">
+<h3>MongoDB for SQL Professionals</h3>
+</div>
+
+<div class="card">
+<h3>Java Programming</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- Resume -->
+
+<section id="resume">
+
+<h2 class="section-title">Resume</h2>
+
+<div style="text-align:center;">
+
+<a href="resume.html" target="_blank" class="btn contact-btn">
+   View Resume
+</a>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<div class="social">
+
+<a href="https://www.linkedin.com/in/bhavana-pharande-634721347">LinkedIn</a>
+
+<a href="https://github.com/BhavanaPharande1723">GitHub</a>
+
+<a href="mailto:bhavanapharande1723@gmail.com">
+Email
+</a>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 Bhavana Pharande | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+const text =
+"Computer Engineering Student | Aspiring Full Stack Developer";
+
+let i = 0;
+
+function typeEffect(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typeEffect,80);
+
+}
+
+}
+
+typeEffect();
+
+</script>
+
+</body>
+</html>
